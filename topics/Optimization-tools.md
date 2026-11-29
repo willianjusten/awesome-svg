@@ -10,6 +10,7 @@
 * [Export SVG for the web with Illustrator](http://creativedroplets.com/export-svg-for-the-web-with-illustrator-cc/)
 * [FakeSMILE](http://leunen.me/fakesmile/index.html)
 * [FastTool SVG Tools](https://fasttool.app/category/image) - Browser-based SVG to PNG conversion, SVG optimization, and related image utilities with client-side processing.
+* [Fig2SVG](https://fig2svg.online/) - Reconstructs raster scientific figures, diagrams, and charts into layered SVGs with editable native text labels, gradients, and PowerPoint/Figma-compatible connectors.
 * [Grumpicon](http://www.grumpicon.com/)
 * [Iconizr](http://iconizr.com/)
 * [Illustrator SVG Exporter Script](https://github.com/iconic/illustrator-svg-exporter)
