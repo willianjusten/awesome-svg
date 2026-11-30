@@ -17,5 +17,7 @@
 * [Text Forge](https://text-forge.github.io/docs) (official plugin) - [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 * [PolyGlyph](https://polyglyph.io/) - Free credits on signup — AI-powered SVG generation
 
+* [Audio Visualizer Online (Sound Wave Art)](https://audiovisualizeronline.com/sound-wave-art-generator) - Free (no charge), browser-local offline audio-to-SVG waveform generator for print, Cricut, and laser cutting
+
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
