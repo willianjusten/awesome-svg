@@ -6,6 +6,7 @@
 * [Freepik](https://www.freepik.com/)
 * [Loading.io](http://loading.io/) - Build Your Ajax Loading Icons with SVG/CSS/GIF.
 * [Onde Baixar SVG](http://willianjusten.com.br/onde-baixar-svg/)
+* [Pastelki](https://github.com/tobob/pastelki-assets) - 500+ gentle SVG pictures for children aged 2-6 under the MIT license, with names in 17 languages and a JSON/CSV catalog.
 * [Pinterest - SVG](http://www.pinterest.com/ligayatg/svg-files-free/)
 * [Pixabay](https://pixabay.com/) - International website for sharing high quality public domain photos, illustrations, vector graphics, and film footage.
 * [svg-icon](http://leungwensen.github.io/svg-icon/) - Select and download SVG icons as SVG symbol sprite file from over 4,000 SVG icons transformed from icon fonts collections.
