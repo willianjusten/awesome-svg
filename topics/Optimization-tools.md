@@ -13,6 +13,7 @@
 * [Grumpicon](http://www.grumpicon.com/)
 * [Iconizr](http://iconizr.com/)
 * [Illustrator SVG Exporter Script](https://github.com/iconic/illustrator-svg-exporter)
+* [myonlinetools.top SVG Optimizer & Design Studio](https://myonlinetools.top/tools/svg-optimizer/) - Browser-local SVG optimizer, self-hosted SVG badge generator, path simplifier, and PNG-to-SVG vectorizer running strictly client-side with zero uploads.
 * [Optimizing Inkscape SVG size for the Web](http://tavmjong.free.fr/blog/?p=79)
 * [Optimizing SVG for Web](http://web-design-weekly.com/2014/10/22/optimizing-svg-web/)
 * [Orthogonal](https://github.com/davidchambers/orthogonal)
