@@ -13,6 +13,7 @@
 - [An SVG Primer for Today's Browsers](http://www.w3.org/Graphics/SVG/IG/resources/svgprimer.html)
 - [Atomic Design no SVG](http://willianjusten.com.br/atomic-design-no-svg/) 🇧🇷 
 - [Caching SVG Sprite in localStorage](http://osvaldas.info/caching-svg-sprite-in-localstorage)
+- [Choose a background when exporting an SVG logo to JPG](https://github.com/mcflysj/formatide-svg-to-png/blob/f665c568f4b4514eba6ec7d96f2cc12862953eed/docs/svg-jpg-background.md) - Compare the same SVG on white and navy JPEG backgrounds and as a transparent PNG.
 - [Clipping in CSS and SVG](http://sarasoueidan.com/blog/css-svg-clipping/)
 - [Coloring SVGs in CSS Background Images](http://codepen.io/noahblon/blog/coloring-svgs-in-css-background-images)
 - [Como usar SVG](http://willianjusten.com.br/como-usar-svg/) 🇧🇷 
