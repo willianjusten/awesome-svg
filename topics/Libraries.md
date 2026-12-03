@@ -44,6 +44,7 @@
 * [VLEX](https://github.com/indus/VLEX)
 * [Walkway](http://www.connoratherton.com/walkway)
 * [wheelnav.js](http://wheelnavjs.softwaretailoring.net)
+* [wirepulse](https://github.com/Rynia/wirepulse) - Zero-dependency Diagram-as-Code compiler and browser studio for pure zero-JS animated architecture SVGs (GitHub README safe, Mermaid import, auto dark/light mode).
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
