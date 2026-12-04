@@ -22,6 +22,7 @@
 * [MetricsGraphics.js](http://metricsgraphicsjs.org/)
 * [mo · js](https://github.com/legomushroom/mojs)
 * [Oea.SVG](http://oeasvg.com/)
+* [offline-qr-svg-js](https://github.com/vutantai95/offline-qr-svg-js) - Zero-dependency pure JavaScript ISO/IEC 18004 QR code to SVG encoder for Node.js and browsers (no canvas or DOM required).
 * [Path JS](https://github.com/andreaferretti/paths-js)
 * [Raphael.js](https://github.com/DmitryBaranovskiy/raphael)
 * [Snap.SVG](http://snapsvg.io/)
