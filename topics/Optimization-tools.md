@@ -2,6 +2,7 @@
 > Optimize your SVG, support older browsers and more.
 
 * [A complete guide to SVG Fallbacks](https://css-tricks.com/a-complete-guide-to-svg-fallbacks)
+* [Apps66 PNG to SVG Vectorizer](https://apps66.com/png-to-svg) - Browser-local VTracer WebAssembly raster-to-SVG vectorizer with border-seeded fake-checkerboard cleanup (free up to 3 images/batch, Pro for bulk ZIP).
 * [Brackets-svg-code-hints](https://github.com/sprintr/brackets-svg-code-hints)
 * [Convertio](https://convertio.co)
 * [Create Paths Online](http://jxnblk.com/paths/)
