@@ -6,6 +6,7 @@
 * [Freepik](https://www.freepik.com/)
 * [Loading.io](http://loading.io/) - Build Your Ajax Loading Icons with SVG/CSS/GIF.
 * [Onde Baixar SVG](http://willianjusten.com.br/onde-baixar-svg/)
+* [Paper Generals Forest Friends SVG Pieces](https://papergenerals.com/pieces) - 56 free hand-drawn style SVG Chess and Xiangqi piece illustrations released under CC BY 4.0.
 * [Pinterest - SVG](http://www.pinterest.com/ligayatg/svg-files-free/)
 * [Pixabay](https://pixabay.com/) - International website for sharing high quality public domain photos, illustrations, vector graphics, and film footage.
 * [svg-icon](http://leungwensen.github.io/svg-icon/) - Select and download SVG icons as SVG symbol sprite file from over 4,000 SVG icons transformed from icon fonts collections.
