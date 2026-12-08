@@ -11,6 +11,7 @@
 * [svg-icon](http://leungwensen.github.io/svg-icon/) - Select and download SVG icons as SVG symbol sprite file from over 4,000 SVG icons transformed from icon fonts collections.
 * [SVG Crowbar](https://github.com/NYTimes/svg-crowbar) - Download svg on a page using the bookmark
 * [SVG Cuts](http://svgcuts.com/blog/category/fsvgotw/)
+* [SVG Design Factory](https://svgdesignfactory.com/) - Free SVG cut files, 300 DPI PNGs, and browser-based seamless SVG pattern builder.
 * [SVG Porn - high quality svg logos](http://svgporn.com/)
 * [SVG Repo](https://svgrepo.com/) - Explore & search library of commercial use OK SVG vectors
 * [Shutterstock](http://www.shutterstock.com/pt/cat-29-Vectors.html)
