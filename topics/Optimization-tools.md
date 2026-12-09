@@ -5,6 +5,7 @@
 * [Brackets-svg-code-hints](https://github.com/sprintr/brackets-svg-code-hints)
 * [Convertio](https://convertio.co)
 * [Create Paths Online](http://jxnblk.com/paths/)
+* [CutReady](https://cutready.site/layered-svg-converter) - Trace raster artwork into SVG with separate color layers for craft cutters. Core conversion runs locally in the browser.
 * [deSVG](http://benhowdle.im/deSVG/)
 * [excalidraw-render](https://github.com/shivama205/excalidraw-render) - Clean, browser-free `.excalidraw` to SVG/PNG renderer. Pure Python + cairosvg; no Node, no headless browser.
 * [Export SVG for the web with Illustrator](http://creativedroplets.com/export-svg-for-the-web-with-illustrator-cc/)
