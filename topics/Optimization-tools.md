@@ -35,6 +35,7 @@
 * [SVG Optimizer](https://github.com/svg/svgo)
 * [`svgi` tool to inspect the content of SVG files](https://github.com/Angelmmiguel/svgi)
 * [SVG Preview](https://github.com/peterflynn/svg-preview)
+* [SVG to STL](https://printaro-tools.com/convert/svg-to-stl) - Free browser tool that turns an SVG into a 3D printable STL or 3MF, with a set height and an optional base plate. Nothing is uploaded.
 * [SVGeezy](http://benhowdle.im/svgeezy/)
 * [svgson](https://github.com/elrumordelaluz/svgson)
 * [svgxuse](https://github.com/Keyamoon/svgxuse)
