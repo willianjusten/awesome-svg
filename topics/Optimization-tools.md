@@ -3,6 +3,7 @@
 
 * [A complete guide to SVG Fallbacks](https://css-tricks.com/a-complete-guide-to-svg-fallbacks)
 * [Brackets-svg-code-hints](https://github.com/sprintr/brackets-svg-code-hints)
+* [Check SVG Animation](https://checksvganimation.com/) - Free online tool to detect, preview and debug SMIL, CSS and JavaScript animations inside SVG files, with timing details and repair hints. Runs entirely in the browser.
 * [Convertio](https://convertio.co)
 * [Create Paths Online](http://jxnblk.com/paths/)
 * [deSVG](http://benhowdle.im/deSVG/)
