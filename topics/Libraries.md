@@ -24,6 +24,7 @@
 * [Oea.SVG](http://oeasvg.com/)
 * [Path JS](https://github.com/andreaferretti/paths-js)
 * [Raphael.js](https://github.com/DmitryBaranovskiy/raphael)
+* [Seal](https://github.com/sealprotocol/seal) - 3KB zero-dependency JavaScript SVG renderer that generates deterministic 160x160 geometric figures from Bitcoin block data.
 * [Snap.SVG](http://snapsvg.io/)
 * [snap.svg.zpd](https://github.com/huei90/snap.svg.zpd)
 * [SnapFoo](http://yuschick.github.io/SnapFoo/)
