@@ -33,3 +33,4 @@
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
+* [Pelican Benchmark](https://pelicanbenchmark.com/models) - Community gallery of SVG drawings that AI models produce for the "pelican riding a bicycle" prompt, with each model's output on its own page.
