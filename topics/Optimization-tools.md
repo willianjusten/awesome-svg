@@ -13,6 +13,7 @@
 * [Grumpicon](http://www.grumpicon.com/)
 * [Iconizr](http://iconizr.com/)
 * [Illustrator SVG Exporter Script](https://github.com/iconic/illustrator-svg-exporter)
+* [MoreMoreTools SVG to PNG](https://moremoretools.com/svg-to-png/) - Client-side SVG to PNG converter that repairs missing viewBox attributes, scales vector artwork from 1x to 8x or custom pixel dimensions, and exports single images or batch ZIPs without server uploads.
 * [Optimizing Inkscape SVG size for the Web](http://tavmjong.free.fr/blog/?p=79)
 * [Optimizing SVG for Web](http://web-design-weekly.com/2014/10/22/optimizing-svg-web/)
 * [Orthogonal](https://github.com/davidchambers/orthogonal)
