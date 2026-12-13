@@ -30,6 +30,7 @@
 * [Polygon feature design: SVG animations for fun and profit](http://product.voxmedia.com/2013/11/25/5426880/polygon-feature-design-svg-animations-for-fun-and-profit)
 * [Run, run, Ruuun!](http://codepen.io/CyrilLevallois/pen/JbrfI/)
 * [Sign on the Dotted Line: Animating Your Own SVG Signature](http://webdesign.tutsplus.com/tutorials/sign-on-the-dotted-line-animating-your-own-svg-signature--cms-23846)
+* [Spritemo Animated SVG Generator](https://spritemo.com/animated-svg-generator) - Browser-based tool for generating lightweight animated SVGs and looping vector animations.
 * [Styling And Animating SVGs With CSS](http://www.smashingmagazine.com/2014/11/03/styling-and-animating-svgs-with-css/)
 * [SVG animation](http://stylecampaign.com/blog/2014/02/svg-animation/)
 * [SVG Animation and CSS Transforms: A Complicated Love Story](http://css-tricks.com/svg-animation-on-css-transforms/)
