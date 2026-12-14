@@ -38,6 +38,7 @@
 * [SVGeezy](http://benhowdle.im/svgeezy/)
 * [svgson](https://github.com/elrumordelaluz/svgson)
 * [svgxuse](https://github.com/Keyamoon/svgxuse)
+* [TextSVG AI Tools](https://textsvgai.com/tools/) - Free browser-based SVG tools: image to SVG tracing, SVGO optimizer, viewer with color editor, and SVG to PNG export. Files are processed in the browser.
 * [Tips for optimising svg delivery for the web](http://calendar.perfplanet.com/2014/tips-for-optimising-svg-delivery-for-the-web/)
 * [Using SVG to shrink your pngs](http://peterhrynkow.com/how-to-compress-a-png-like-a-jpeg)
 * [Vector Magic](http://vectormagic.com/)
