@@ -37,6 +37,7 @@
 * [SVGRef](http://keith-wood.name/svgRef.html)
 * [SvgVerlet.js](https://github.com/miketucker/svg-verlet.js)
 * [SVGWeb](https://code.google.com/p/svgweb/)
+* [ThorVG](https://github.com/thorvg/thorvg) - Lightweight 2D vector graphics engine for SVG rendering with CPU and GPU backends.
 * [Two.js](http://jonobr1.github.io/two.js/)
 * [VelocityJS](http://julian.com/research/velocity/#svg)
 * [Vivid.js](https://webkul.github.io/vivid/)
