@@ -30,6 +30,7 @@
 * [SVG Space Rocket!](http://codepen.io/chrisgannon/pen/QbLMxz)
 * [Play with Orca](http://codepen.io/diegoleme/pen/rIokB)
 * [SVG Wow](http://svg-wow.org/)
+* [VectorBench](https://vectorbench.ai) - AI models generate SVG code for the same prompts, and blind head-to-head votes rank them on a leaderboard.
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
