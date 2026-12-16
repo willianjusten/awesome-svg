@@ -16,6 +16,7 @@
 * [CleverBrush](https://www.cleverbrush.com) - Free (no charge) to draw online, there are also white-labeled version available
 * [Text Forge](https://text-forge.github.io/docs) (official plugin) - [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 * [PolyGlyph](https://polyglyph.io/) - Free credits on signup — AI-powered SVG generation
+* [GenMagic SVG API](https://genmagic.co/svg-api) - Pay-as-you-go AI SVG generation ($0.075 to $0.45 per editable vector via Recraft V4/V4.1, no subscription, $0.50 starter credit, studio and OpenAI-compatible API)
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
