@@ -31,6 +31,7 @@
 * [svg-pan-zoom](https://github.com/ariutta/svg-pan-zoom)
 * [SVG.js](https://svgjs.dev/)
 * [svg-captcha](https://github.com/lemonce/svg-captcha)
+* [SVG Comic Bubbles](https://github.com/jiaqiangbandongg/svg-comic-bubbles) - Dependency-free SVG speech bubbles, thought clouds, and captions with drag handles and editable text.
 * [SVGMaster](https://oaxoa.github.io/SVGMaster/)
 * [SVGnest](https://github.com/Jack000/SVGnest)
 * [SVGPan](https://code.google.com/p/svgpan/)
