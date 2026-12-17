@@ -16,6 +16,7 @@
 * [CleverBrush](https://www.cleverbrush.com) - Free (no charge) to draw online, there are also white-labeled version available
 * [Text Forge](https://text-forge.github.io/docs) (official plugin) - [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 * [PolyGlyph](https://polyglyph.io/) - Free credits on signup — AI-powered SVG generation
+* [NENE Vector Animation](https://nene.video/vector-animation) - Free browser quick edit to animate SVG logos and geometric shapes into 60fps MP4 or transparent alpha WebM.
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
