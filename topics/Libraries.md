@@ -2,6 +2,7 @@
 > Some libraries to help us to work with SVG.
 
 * [Animate Plus](https://github.com/bendc/animateplus)
+* [Badgecraft](https://github.com/ParthJadhav/badgecraft) - Turn SVG artwork into an interactive 3D enamel badge for a web page.
 * [Bonsai.js](http://bonsaijs.org/)
 * [Brainmap.js](https://github.com/chihebnabil/brainmap.js)
 * [Brush Photo & Video Library](https://github.com/IgorShadurin/brush-photo-video-lib) - Renders repeated Unicode text along smooth SVG paths over embedded photos, with dependency-free ports for 20 languages.
