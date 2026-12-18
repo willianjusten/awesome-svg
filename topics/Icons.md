@@ -40,5 +40,6 @@
 * [Useiconic](https://useiconic.com/guides/)
 * [theSVG](https://thesvg.org/) - A beautiful library of 4,000+ brand SVG logos with multiple variants and a free API
 * [VectorLogoZone](https://www.vectorlogo.zone/) - consistently formatted SVG logos
+* [Gelatin UI Icons](https://gelatinui.com/icons) - Animated SVG icons with React source and motion previews.
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
