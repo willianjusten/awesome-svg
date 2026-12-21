@@ -10,6 +10,7 @@
 * [Chartist.js](http://gionkunz.github.io/chartist-js/)
 * [D3.js](http://d3js.org/)
 * [DrawSVG](https://github.com/petercollingridge/DrawSVG)
+* [FamilyStories Avatars](https://github.com/vedadtaranin/familystories-avatars) - JavaScript library for rendering customizable SVG portraits and profile frames locally.
 * [Frappé](https://github.com/frappe/charts)
 * [GraphicsJS](http://www.graphicsjs.org)
 * [GreenSock Draw SVG](http://greensock.com/drawSVG)
