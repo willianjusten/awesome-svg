@@ -15,6 +15,7 @@
 * [SVG Patterns Gallery](http://philbit.com/svgpatterns/)
 * [svg-patterns](https://github.com/derhuerst/svg-patterns)
 * [SVG quasicrystal generator](http://berjon.com/quasi/)
+* [Gridpad](https://gridpad.cc/) - Free browser-based generator for true-scale 1:1 graph, dot-grid, isometric and semi-log grid patterns exported as clean vector SVG or PDF (no signup).
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
