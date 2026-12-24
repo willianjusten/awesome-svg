@@ -21,6 +21,7 @@
 * [Scour](http://www.codedread.com/scour/)
 * [Script to export PSD to SVG](http://hackingui.com/design/export-photoshop-layer-to-svg/)
 * [smil2css](https://github.com/webframes/smil2css)
+* [Spark Image to SVG](https://sparkformac.com/tools/image-to-svg) - Free PNG, JPG, and WebP to SVG vector tracer powered by VTracer WebAssembly with live before/after preview and color-layer controls. Runs locally in the browser with no uploads.
 * [svg2png command line wrapper](https://github.com/mcous/svg2png-command)
 * [SVG Cleaner](https://github.com/RazrFalcon/SVGCleaner)
 * [SVG Dashed Line Generator](http://gigacore.github.io/demos/svg-stroke-dasharray-generator/)
