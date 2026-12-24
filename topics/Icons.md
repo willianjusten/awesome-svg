@@ -19,7 +19,7 @@
 * [Icon Fonts vs SVG](http://css-tricks.com/icon-fonts-vs-svg/)
 * [Iconmonstr](http://iconmonstr.com/)
 * [ICONS Repo](https://iconsrepo.com/) - Editable (colors, thickness, rotation, background) SVG icons library/tool
-* [Jhuicon](https://icon.jhu.kr/en/) - 10,000 free MIT icons in line and filled styles (20,000 SVGs), with a browser editor and a keyless API
+* [jhuicon](https://icon.jhu.kr/en/) - 10,000 free MIT icons in line and filled styles (20,000 SVGs), with a browser editor and a keyless API
 * [Loaders with just SVG](http://samherbert.net/svg-loaders/)
 * [LogoSear.ch](https://logosear.ch/search.html) - search engine with over 200,000 SVG logos indexed
 * [Manipulating svg icons with simple css](http://webdesign.tutsplus.com/articles/manipulating-svg-icons-with-simple-css--webdesign-15694)
