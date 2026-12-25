@@ -21,6 +21,7 @@
 * [Scour](http://www.codedread.com/scour/)
 * [Script to export PSD to SVG](http://hackingui.com/design/export-photoshop-layer-to-svg/)
 * [smil2css](https://github.com/webframes/smil2css)
+* [StayLocalKit Image to SVG](https://staylocalkit.com/tools/image-to-svg) - Client-side raster-to-SVG tracer for logos and line art with color quantization, path smoothing, and per-color layer ZIP export. Runs locally in the browser with no uploads.
 * [svg2png command line wrapper](https://github.com/mcous/svg2png-command)
 * [SVG Cleaner](https://github.com/RazrFalcon/SVGCleaner)
 * [SVG Dashed Line Generator](http://gigacore.github.io/demos/svg-stroke-dasharray-generator/)
