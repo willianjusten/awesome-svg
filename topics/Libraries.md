@@ -8,6 +8,7 @@
 * [C3.js](https://github.com/masayuki0812/c3)
 * [Charted](http://www.charted.co/)
 * [Chartist.js](http://gionkunz.github.io/chartist-js/)
+* [ChartKit](https://github.com/toddynho/chartkit) - Zero-dependency SVG charting library that renders 40+ chart types from a validated JSON spec in Node, edge workers, and major JS frameworks.
 * [D3.js](http://d3js.org/)
 * [DrawSVG](https://github.com/petercollingridge/DrawSVG)
 * [Frappé](https://github.com/frappe/charts)
