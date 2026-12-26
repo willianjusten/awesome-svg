@@ -40,5 +40,6 @@
 * [Useiconic](https://useiconic.com/guides/)
 * [theSVG](https://thesvg.org/) - A beautiful library of 4,000+ brand SVG logos with multiple variants and a free API
 * [VectorLogoZone](https://www.vectorlogo.zone/) - consistently formatted SVG logos
+* [vnlogos](https://github.com/RinNguyens/vnlogos) - Vietnamese bank and brand logos, and 525 line icons of Vietnam's landmarks, food and crafts
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
