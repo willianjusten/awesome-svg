@@ -14,6 +14,7 @@
 * [Hybrid SVG icons](http://hybicon.softwaretailoring.net/)
 * [IcoGenie](https://www.icogenie.xyz/) - AI-powered SVG icon generation from text descriptions
 * [IconSear.ch](https://iconsear.ch/search.html) - search engine with over 50,000 SVG icons indexed
+* [IconZebra](https://www.iconzebra.com) - Search 23,366 free SVG and PNG icons across 14 open-source sets with one-click SVG, JSX, Vue, and Data URI copy.
 * [Icon System with SVG Sprites](http://css-tricks.com/svg-sprites-use-better-icon-fonts/)
 * [IconicFonts](https://github.com/iconicFonts/iconic-fonts/) - provides more than 55 icon sets with over 60,000 icons
 * [Icon Fonts vs SVG](http://css-tricks.com/icon-fonts-vs-svg/)
