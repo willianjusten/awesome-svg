@@ -11,6 +11,7 @@
 * [Inkpad](https://github.com/sprang/Inkpad) - [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 * [Inkscape](http://www.inkscape.org/en/) - [FOSS](https://en.wikipedia.org/wiki/Free_and_open-source_software)
 * [Sketch](http://bohemiancoding.com/sketch/) - $79.99
+* [SVG Diagram](https://svgdiagram.ai/templates) - [FOSS](https://github.com/tonyzedginidze/svgdiagram) - 1,073 editable SVG diagram templates in 15 languages with free no-login browser editor and local CLI.
 * [Webcode](http://www.webcodeapp.com/) - $39.99
 * [Gravit Designer](https://www.designer.io) - Free (no charge)
 * [CleverBrush](https://www.cleverbrush.com) - Free (no charge) to draw online, there are also white-labeled version available
