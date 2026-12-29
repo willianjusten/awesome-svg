@@ -14,6 +14,7 @@
 * [SVG Porn - high quality svg logos](http://svgporn.com/)
 * [SVG Repo](https://svgrepo.com/) - Explore & search library of commercial use OK SVG vectors
 * [Shutterstock](http://www.shutterstock.com/pt/cat-29-Vectors.html)
+* [Stick Figure SVG Poses](https://github.com/stickfigure-ai/stick-figure-svg-poses) - 60 free hand-drawn vector stick figure poses (20 poses × 3 themes) under CC0-1.0.
 * [The Noun Project](http://thenounproject.com/)
 * [Vecteezy](http://www.vecteezy.com/)
 
