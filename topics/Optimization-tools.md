@@ -3,6 +3,7 @@
 
 * [A complete guide to SVG Fallbacks](https://css-tricks.com/a-complete-guide-to-svg-fallbacks)
 * [Brackets-svg-code-hints](https://github.com/sprintr/brackets-svg-code-hints)
+* [Color Invert SVG Inverter](https://colorinvert.online/svg-inverter/) - Open-source browser-based SVG XML color inverter (OKLCH dark mode, RGB flip, pure whiteout, per-color swatch overrides, and CSS Data URI export) with zero server uploads.
 * [Convertio](https://convertio.co)
 * [Create Paths Online](http://jxnblk.com/paths/)
 * [deSVG](http://benhowdle.im/deSVG/)
