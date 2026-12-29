@@ -15,6 +15,7 @@
 * [SVG Patterns Gallery](http://philbit.com/svgpatterns/)
 * [svg-patterns](https://github.com/derhuerst/svg-patterns)
 * [SVG quasicrystal generator](http://berjon.com/quasi/)
+* [Prefectures Japanese Wagara SVG Patterns](https://www.prefecturestea.com/japanese-patterns) - 53 free CC0 public-domain seamless traditional Japanese vector patterns (Seigaiha, Asanoha, Shippo, Sakura, Koi) in SVG and PNG.
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
