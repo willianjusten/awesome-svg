@@ -44,6 +44,7 @@
 * [The Simple Intro to SVG Animation](http://davidwalsh.name/svg-animation)
 * [The State of SVG Animation](http://blogs.adobe.com/dreamweaver/2015/06/the-state-of-svg-animation.html)
 * [Weighing SVG Animation Techniques](https://css-tricks.com/weighing-svg-animation-techniques-benchmarks/)
+* [Vecora SVG Loaders](https://vecoraicons.com/svg-loaders) - 900+ zero-dependency pure SMIL animated SVG loaders with live customization ([GitHub](https://github.com/makkurt78/vecora-svg-loaders))
 
 ---
 [Back to Home](https://github.com/willianjusten/awesome-svg)
